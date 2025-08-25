@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional Manufacturing Design System
+Solar Industry Color Palette - Blues, Greens, Professional Grays
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Crossroads Solar Brand Colors */
+    --background: 198 17% 94%; /* #F1F2F2, a very light version of #2F4F4F */
+    --foreground: 198 28% 24%; /* #2F4F4F */
+
+    --card: 198 17% 98%; /* #FAFAFA, very light background for cards */
+    --card-foreground: 198 28% 24%; /* #2F4F4F */
+
+    --popover: 198 17% 98%;
+    --popover-foreground: 198 28% 24%;
+
+    --primary: 198 28% 24%; /* #2F4F4F */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 198 100% 20%; /* darker #2F4F4F */
+
+    --secondary: 200 100% 20%; /* #004466 */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 198 17% 90%; /* lighter #2F4F4F */
+    --muted-foreground: 198 17% 40%;
+
+    --accent: 20 4% 64%; /* #A19B9A */
+    --accent-foreground: 198 28% 24%;
+
+    /* Status colors (unchanged) */
+    --success: 145 65% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 45 95% 55%;
+    --warning-foreground: 45 95% 15%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 198 17% 80%;
+    --input: 198 17% 98%;
+    --ring: 200 100% 20%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(145 65% 55%));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(198 17% 94%));
+
+    --shadow-card: 0 4px 20px -4px hsl(var(--primary) / 0.08);
+    --shadow-success: 0 4px 16px -4px hsl(var(--success) / 0.15);
+    --shadow-glow: 0 0 30px hsl(var(--secondary) / 0.18);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s ease-out;
+
+    --sidebar-background: 198 28% 24%; /* #2F4F4F */
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 200 100% 20%; /* #004466 */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 4% 64%; /* #A19B9A */
+    --sidebar-accent-foreground: 198 28% 24%;
+    --sidebar-border: 198 17% 80%;
+    --sidebar-ring: 200 100% 20%;
+  }
+
+  .dark {
+    --background: 198 28% 14%; /* dark #2F4F4F */
+    --foreground: 0 0% 100%;
+    --card: 198 28% 18%;
+    --card-foreground: 0 0% 100%;
+    --popover: 198 28% 18%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 198 17% 94%;
+    --primary-foreground: 198 28% 24%;
+    --secondary: 200 100% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 198 28% 18%;
+    --muted-foreground: 198 17% 80%;
+    --accent: 20 4% 64%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 198 17% 40%;
+    --input: 198 28% 18%;
+    --ring: 200 100% 20%;
+    --sidebar-background: 198 28% 14%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 200 100% 20%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 4% 64%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 198 17% 40%;
+    --sidebar-ring: 200 100% 20%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
